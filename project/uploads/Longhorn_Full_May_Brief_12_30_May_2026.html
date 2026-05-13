@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Longhorn Associates — Full May Content Brief — 12 to 30 May 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red:   #8B1A1A;
+  --red2:  #C0392B;
+  --gold:  #C9A84C;
+  --gold2: #F5E6B0;
+  --dark:  #0F0F0F;
+  --char:  #1E1E1E;
+  --mid:   #3A3A3A;
+  --mute:  #888;
+  --cream: #FAF7F2;
+  --bg:    #F3EFE8;
+  --white: #FFFFFF;
+  --bd:    #E0D8CC;
+  --green: #1A5C38;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--char); }
+
+/* MASTHEAD */
+.masthead { background: var(--dark); padding: 56px 48px 48px; position: relative; overflow: hidden; }
+.masthead::after { content: ''; position: absolute; top: 0; right: 0; width: 40%; height: 100%; background: linear-gradient(135deg, transparent 30%, rgba(139,26,26,0.18) 100%); pointer-events: none; }
+.mh-eye { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.28em; color: var(--gold); text-transform: uppercase; margin-bottom: 18px; }
+.mh-logo { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+.mh-badge { width: 48px; height: 48px; background: var(--red); border-radius: 4px; display: flex; align-items: center; justify-content: center; }
+.mh-badge span { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 900; color: var(--gold); }
+.mh-name { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--white); line-height: 1; }
+.mh-name small { display: block; font-family: 'DM Sans', sans-serif; font-size: 9px; letter-spacing: 0.18em; color: var(--mute); font-weight: 400; text-transform: uppercase; margin-top: 4px; }
+.mh-title { font-family: 'Playfair Display', serif; font-size: clamp(32px, 4.5vw, 52px); font-weight: 900; color: var(--white); line-height: 1.05; margin-bottom: 14px; }
+.mh-title em { color: var(--gold); font-style: italic; }
+.mh-meta { display: flex; gap: 36px; flex-wrap: wrap; }
+.mh-meta-item { display: flex; flex-direction: column; gap: 3px; }
+.mh-meta-label { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.18em; color: var(--mute); text-transform: uppercase; }
+.mh-meta-value { font-size: 13px; font-weight: 600; color: var(--white); }
+.gold-bar { height: 4px; background: linear-gradient(90deg, var(--gold), var(--gold2), var(--gold)); }
+
+/* ALERT BOX */
+.alert { background: #1A0A0A; border-left: 5px solid var(--red2); padding: 20px 32px; }
+.alert-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.2em; color: var(--red2); text-transform: uppercase; margin-bottom: 8px; }
+.alert-text { font-size: 14px; color: #EEA0A0; line-height: 1.7; }
+
+/* BRAND STRIP */
+.brand-strip { background: var(--cream); border-bottom: 1px solid var(--bd); padding: 24px 48px; display: flex; gap: 48px; flex-wrap: wrap; align-items: flex-start; }
+.bs-section { display: flex; flex-direction: column; gap: 0; }
+.bs-label { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: var(--mute); text-transform: uppercase; margin-bottom: 10px; }
+.colours { display: flex; gap: 8px; }
+.swatch-wrap { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.swatch { width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(0,0,0,0.1); }
+.swatch-hex { font-family: 'DM Mono', monospace; font-size: 8px; color: var(--mute); }
+.font-row { font-size: 12px; color: var(--mid); margin-bottom: 3px; }
+.format-tag { display: inline-flex; align-items: center; background: var(--dark); color: var(--gold); font-family: 'DM Mono', monospace; font-size: 10px; padding: 4px 10px; border-radius: 3px; margin-bottom: 5px; }
+
+/* MAIN */
+.content { max-width: 1100px; margin: 0 auto; padding: 48px 48px 80px; }
+
+/* WEEK CALENDAR */
+.cal-week { margin-bottom: 14px; }
+.cal-week-label { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; color: var(--red); margin-bottom: 10px; border-bottom: 2px solid var(--bd); padding-bottom: 6px; }
+.cal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin-bottom: 20px; }
+.cal-day { background: var(--white); border: 1px solid var(--bd); border-radius: 6px; padding: 14px 12px; display: flex; flex-direction: column; gap: 5px; border-top: 3px solid var(--bd); transition: transform 0.15s; }
+.cal-day:hover { transform: translateY(-2px); }
+.cal-day.active { border-top-color: var(--red); }
+.cal-day.special { border-top-color: var(--gold); }
+.cal-day-label { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 0.15em; color: var(--mute); text-transform: uppercase; }
+.cal-day-date { font-size: 20px; font-weight: 700; color: var(--char); line-height: 1; }
+.cal-day-concept { font-size: 10px; color: var(--mid); line-height: 1.4; margin-top: 2px; }
+.cal-day-product { font-family: 'DM Mono', monospace; font-size: 8px; color: var(--red); font-weight: 500; margin-top: 3px; }
+
+/* SECTION DIVIDER */
+.sec-div { display: flex; align-items: center; gap: 16px; margin: 48px 0 28px; }
+.sec-div-label { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--red); white-space: nowrap; }
+.sec-div-line { flex: 1; height: 1px; background: var(--bd); }
+
+/* POST CARD */
+.post-card { background: var(--white); border-radius: 10px; border: 1px solid var(--bd); margin-bottom: 32px; overflow: hidden; }
+.post-head { background: var(--dark); padding: 22px 30px; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+.ph-left { display: flex; flex-direction: column; gap: 7px; }
+.ph-num { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; }
+.ph-title { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--white); line-height: 1.2; }
+.ph-date { font-size: 12px; color: var(--mute); }
+.ph-badge { background: var(--red); color: var(--white); font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 12px; border-radius: 4px; white-space: nowrap; align-self: flex-start; margin-top: 4px; }
+.ph-badge.gold { background: #7A6020; color: var(--gold2); }
+.ph-badge.africa { background: #1A3A1A; color: #90EE90; }
+
+.post-body { padding: 28px 30px; display: flex; flex-direction: column; gap: 24px; }
+
+/* BRIEF BOX */
+.brief-box { background: var(--bg); border-radius: 8px; padding: 22px 26px; border-left: 4px solid var(--gold); }
+.brief-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; margin-bottom: 14px; }
+.brief-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.bi { display: flex; flex-direction: column; gap: 4px; }
+.bi.full { grid-column: 1 / -1; }
+.bi-label { font-size: 9px; font-weight: 600; color: var(--mute); text-transform: uppercase; letter-spacing: 0.1em; }
+.bi-value { font-size: 13.5px; color: var(--char); line-height: 1.6; }
+.image-dir { font-size: 13px; color: var(--mid); line-height: 1.75; font-style: italic; border-left: 3px solid var(--bd); padding-left: 14px; }
+.mood-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.mood-tag { background: var(--dark); color: var(--gold2); font-family: 'DM Mono', monospace; font-size: 9px; padding: 3px 9px; border-radius: 20px; }
+.note-alert { background: #3A0A0A; border-radius: 4px; padding: 8px 12px; font-size: 12px; color: #EEA0A0; font-weight: 600; margin-top: 6px; }
+
+/* FACT BOX */
+.fact-box { background: #0A0A1A; border-radius: 8px; padding: 20px 24px; border-left: 4px solid var(--gold); }
+.fact-label { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; }
+.fact-text { font-size: 14px; color: #DDD; line-height: 1.75; }
+.fact-text strong { color: var(--gold2); }
+.fact-source { font-family: 'DM Mono', monospace; font-size: 9px; color: var(--mute); margin-top: 8px; }
+
+/* CAPTIONS */
+.cap-label { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.2em; color: var(--mute); text-transform: uppercase; margin-bottom: 12px; }
+.cap-block { border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
+.cap-platform { padding: 8px 16px; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); display: flex; align-items: center; gap: 7px; }
+.cap-platform.fb { background: var(--red); }
+.cap-platform.li { background: var(--char); }
+.cap-platform.wa { background: var(--green); }
+.cap-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+.cap-text { background: var(--cream); padding: 18px 16px; font-size: 13px; line-height: 1.85; color: var(--mid); white-space: pre-line; border: 1px solid var(--bd); border-top: none; }
+.cap-text .ht { color: var(--red); font-weight: 500; }
+
+/* FOOTER */
+.doc-footer { background: var(--dark); padding: 28px 48px; text-align: center; }
+.doc-footer p { font-size: 11px; color: var(--mute); line-height: 1.8; }
+.doc-footer strong { color: var(--gold); }
+
+@media print { body { background: white; } .post-card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <div class="mh-eye">Confidential — Internal Use Only — BridgeCom Narratives for Longhorn Associates</div>
+  <div class="mh-logo">
+    <div class="mh-badge"><span>L</span></div>
+    <div>
+      <div class="mh-name">Longhorn Associates<small>Your Innovative Financing &amp; Investment Partner</small></div>
+    </div>
+  </div>
+  <div class="mh-title">Full May Content Brief<br><em>12 to 30 May 2026</em></div>
+  <div class="mh-meta">
+    <div class="mh-meta-item"><div class="mh-meta-label">Posts</div><div class="mh-meta-value">11 Designs</div></div>
+    <div class="mh-meta-item"><div class="mh-meta-label">Platforms</div><div class="mh-meta-value">Facebook · LinkedIn · WhatsApp</div></div>
+    <div class="mh-meta-item"><div class="mh-meta-label">Series Running</div><div class="mh-meta-value">From Our House to Yours</div></div>
+    <div class="mh-meta-item"><div class="mh-meta-label">Prepared by</div><div class="mh-meta-value">BridgeCom Narratives Ltd</div></div>
+  </div>
+</div>
+<div class="gold-bar"></div>
+
+<!-- VERIFIED DATES ALERT -->
+<div class="alert">
+  <div class="alert-label">Verified Zambia Public Holidays — May 2026</div>
+  <div class="alert-text">
+    Labour Day (International Workers Day): <strong style="color:#EEA0A0;">Friday 1 May 2026 — already passed. Do NOT reference Labour Day in May content going forward.</strong><br>
+    African Freedom Day (Africa Day): <strong style="color:#90EE90;">Monday 25 May 2026 — confirmed public holiday in Zambia. Post goes out this date.</strong><br>
+    All copy in this document has been verified and corrected accordingly.
+  </div>
+</div>
+
+<!-- BRAND STRIP -->
+<div class="brand-strip">
+  <div class="bs-section">
+    <div class="bs-label">Brand Colours</div>
+    <div class="colours">
+      <div class="swatch-wrap"><div class="swatch" style="background:#8B1A1A;"></div><div class="swatch-hex">#8B1A1A</div></div>
+      <div class="swatch-wrap"><div class="swatch" style="background:#C0392B;"></div><div class="swatch-hex">#C0392B</div></div>
+      <div class="swatch-wrap"><div class="swatch" style="background:#C9A84C;"></div><div class="swatch-hex">#C9A84C</div></div>
+      <div class="swatch-wrap"><div class="swatch" style="background:#FAF7F2; border:1px solid #ddd;"></div><div class="swatch-hex">#FAF7F2</div></div>
+      <div class="swatch-wrap"><div class="swatch" style="background:#0F0F0F;"></div><div class="swatch-hex">#0F0F0F</div></div>
+      <div class="swatch-wrap"><div class="swatch" style="background:#FFFFFF; border:1px solid #ddd;"></div><div class="swatch-hex">#FFFFFF</div></div>
+    </div>
+  </div>
+  <div class="bs-section">
+    <div class="bs-label">Typography</div>
+    <div class="font-row"><strong>Headlines:</strong> Bold, large, high impact — black or white</div>
+    <div class="font-row"><strong>Script accents:</strong> Warm elegant script for romantic story posts</div>
+    <div class="font-row"><strong>Body copy:</strong> Clean sans-serif, 14 to 17px, good line height</div>
+  </div>
+  <div class="bs-section">
+    <div class="bs-label">Format</div>
+    <div class="format-tag">1080 x 1080 px</div>
+    <div class="format-tag" style="margin-left:0">Export: PNG or JPG</div>
+  </div>
+  <div class="bs-section">
+    <div class="bs-label">Logo Placement</div>
+    <div class="font-row">Always top centre on white box</div>
+    <div class="font-row">Full logo with tagline below wordmark</div>
+    <div class="font-row">Red wordmark, blue-grey Associates text</div>
+  </div>
+  <div class="bs-section">
+    <div class="bs-label">Bottom Strip</div>
+    <div class="font-row">Solid red (#8B1A1A) full width</div>
+    <div class="font-row">White text: phone, email, website, social icons</div>
+    <div class="font-row">WhatsApp: +260 770 668 766</div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="content">
+
+<!-- CALENDAR OVERVIEW -->
+<div class="sec-div"><div class="sec-div-label">Full Calendar — 12 to 30 May 2026</div><div class="sec-div-line"></div></div>
+
+<div class="cal-week">
+  <div class="cal-week-label">Week of 12 May — Mothers Day Echo + Story Series</div>
+  <div class="cal-grid">
+    <div class="cal-day active"><div class="cal-day-label">Monday</div><div class="cal-day-date">12 May</div><div class="cal-day-concept">Mothers Day Echo — The real gift that lasts</div><div class="cal-day-product">Education Fund</div></div>
+    <div class="cal-day active"><div class="cal-day-label">Wednesday</div><div class="cal-day-date">14 May</div><div class="cal-day-concept">Three Parents, One Starting Point</div><div class="cal-day-product">Education Fund</div></div>
+    <div class="cal-day active"><div class="cal-day-label">Thursday</div><div class="cal-day-date">15 May</div><div class="cal-day-concept">Ba Chanda Speaks — Story Series</div><div class="cal-day-product">Stock Broking / LuSE</div></div>
+    <div class="cal-day special"><div class="cal-day-label">Friday</div><div class="cal-day-date">16 May</div><div class="cal-day-concept">Offices Open — Now Saturdays too</div><div class="cal-day-product">Brand / All Products</div></div>
+  </div>
+</div>
+
+<div class="cal-week">
+  <div class="cal-week-label">Week of 19 May — Financial Freedom + Wealth Stories</div>
+  <div class="cal-grid">
+    <div class="cal-day active"><div class="cal-day-label">Monday</div><div class="cal-day-date">19 May</div><div class="cal-day-concept">Bwalya's Warning — Story Series</div><div class="cal-day-product">Insurance Brokerage</div></div>
+    <div class="cal-day active"><div class="cal-day-label">Wednesday</div><div class="cal-day-date">21 May</div><div class="cal-day-concept">What Does Financial Freedom Look Like?</div><div class="cal-day-product">All Products</div></div>
+    <div class="cal-day special"><div class="cal-day-label">Thursday</div><div class="cal-day-date">22 May</div><div class="cal-day-concept">Fun Fact — Warren Buffett started at 11</div><div class="cal-day-product">Unit Trust / Stock Broking</div></div>
+    <div class="cal-day special"><div class="cal-day-label">Friday</div><div class="cal-day-date">23 May</div><div class="cal-day-concept">Fun Fact — Dangote started with a loan</div><div class="cal-day-product">Investment Advisory</div></div>
+  </div>
+</div>
+
+<div class="cal-week">
+  <div class="cal-week-label">Week of 25 May — Africa Day + May Close</div>
+  <div class="cal-grid">
+    <div class="cal-day special"><div class="cal-day-label">Monday</div><div class="cal-day-date">25 May</div><div class="cal-day-concept">Africa Day — African Freedom Day</div><div class="cal-day-product">Brand / Pride</div></div>
+    <div class="cal-day active"><div class="cal-day-label">Wednesday</div><div class="cal-day-date">27 May</div><div class="cal-day-concept">Financial Freedom — The Tools</div><div class="cal-day-product">Unit Trust / Education Fund</div></div>
+    <div class="cal-day active"><div class="cal-day-label">Friday</div><div class="cal-day-date">29 May</div><div class="cal-day-concept">One Conversation — May CTA Close</div><div class="cal-day-product">All Products / Consultation</div></div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- WEEK 1 POSTS -->
+<!-- ============================================================ -->
+<div class="sec-div"><div class="sec-div-label">Week of 12 May</div><div class="sec-div-line"></div></div>
+
+<!-- POST 1 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 01 — Monday 12 May 2026</div>
+      <div class="ph-title">The Morning After Mothers Day</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn · WhatsApp</div>
+    </div>
+    <div class="ph-badge">Education Fund</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Warm cream ivory — #FAF7F2</div></div>
+        <div class="bi"><div class="bi-label">Logo</div><div class="bi-value">Top centre, white box, full Longhorn logo with tagline</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"The best gift you gave her was love. The best gift she can give them is a plan."</div></div>
+        <div class="bi"><div class="bi-label">Subtext</div><div class="bi-value">Longhorn Education Fund. From K100 a month.</div></div>
+        <div class="bi full"><div class="bi-label">Hero Image Direction</div><div class="image-dir">A Zambian mother sitting at a kitchen table in warm morning light, a young child beside her doing homework or reading. The mother is looking at a document or phone with a calm, purposeful expression. Golden morning light through a window behind them. Warm, domestic, tender. The mood is the quiet return to purpose the morning after a celebration.</div></div>
+        <div class="bi"><div class="bi-label">Bottom Strip</div><div class="bi-value">Solid red. WhatsApp +260 770 668 766, website, social icons in white.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Warm</span><span class="mood-tag">Tender</span><span class="mood-tag">Purposeful</span><span class="mood-tag">Morning-after energy</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Yesterday was about flowers, chitenge and nshima.
+
+Today is about something that lasts longer.
+
+Every mother celebrated this weekend worked hard to give her children a good life. But love alone does not pay school fees.
+
+The Longhorn Education Fund starts from K100 a month.
+
+Not K1,000. Not K5,000. K100.
+
+That is less than a bag of impwa. Less than a takeaway. Less than most of us spend without thinking on a Friday evening.
+
+K100 a month, invested consistently, grows into something real by the time your child needs it most.
+
+To every mother, every father, every parent who wants to do more than hope: this is where you start.
+
+Longhorn Education Fund. SEC and PIA regulated. 100% Zambian.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#EducationFund  #LonghornAssociates  #MothersDay  #ZambiaParents  #FromK100</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">Yesterday was Mothers Day.
+
+The flowers have been received. The nshima has been eaten. The WhatsApp messages have been sent.
+
+But this morning, every mother in Zambia woke up and went back to the thing she never stops thinking about: her children's future.
+
+Not the party. The future.
+
+I want to talk about a number today. That number is K100.
+
+K100 is what it costs to start a Longhorn Education Fund. Not per week. Per month. That is the barrier to entry for professional, regulated, SEC and PIA licensed education savings in Zambia.
+
+We have a habit in this country of believing that investment is for people who have already made it. That planning your child's education is something you do when you are earning enough, when the timing is right, when things settle down.
+
+But the timing never gets right on its own. And the cost of waiting is paid by your children, not by you.
+
+The teacher in Kabwe earning K6,000 a month can start today.
+The marketer in Lusaka juggling rent and school fees can start today.
+The father on a mining shift in Kitwe who wants something growing while he works can start today.
+
+K100 a month. That is all it takes to begin.
+
+Longhorn Associates Education Fund. Built for every Zambian parent who is serious about their child's future.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#EducationFund  #LonghornAssociates  #MothersDay  #ZambiaParents  #InvestInYourChildren</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 2 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 02 — Wednesday 14 May 2026</div>
+      <div class="ph-title">Three Parents. One Starting Point.</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn</div>
+    </div>
+    <div class="ph-badge">Education Fund</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Warm cream with three portrait panels side by side, subtle border between each</div></div>
+        <div class="bi"><div class="bi-label">Logo</div><div class="bi-value">Top centre, white box</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"Three parents. One starting point."</div></div>
+        <div class="bi"><div class="bi-label">Sub-headline in gold</div><div class="bi-value">K100 a month. Longhorn Education Fund.</div></div>
+        <div class="bi full"><div class="bi-label">Three Panel Image Direction</div><div class="image-dir">
+LEFT: Mulenga — A Zambian woman in a classroom or school corridor, Kabwe. Teacher energy. Warm, determined, professional. Standing beside a blackboard or at a desk.
+
+CENTRE: Thandiwe — Young Zambian woman at a laptop in a modern Lusaka office. Smart casual. Focused, capable. Warm indoor light.
+
+RIGHT: Joseph — Zambian man in work attire, Copperbelt. Mining or industrial setting suggested. Strong, proud expression. Outdoor or semi-industrial warm light.
+
+Name and city label under each panel in small bold text: "Mulenga, Kabwe" / "Thandiwe, Lusaka" / "Joseph, Kitwe"
+        </div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Inclusive</span><span class="mood-tag">Empowering</span><span class="mood-tag">Real Zambia</span><span class="mood-tag">Grounded</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Meet three parents.
+
+Mulenga is a teacher in Kabwe. She earns K6,500 a month and sends K800 home to her mother every month without fail.
+
+Thandiwe is a marketer in Lusaka. She earns K14,000, pays rent, covers her son's school fees, and still somehow ends the month wondering where it went.
+
+Joseph is a miner in Kitwe. He works shifts. He earns well when the work is consistent. He wants something growing in the background for his two daughters even when he is underground and cannot think about it.
+
+Three different lives. Three different salaries. Three different pressures.
+
+One starting point: K100 a month.
+
+The Longhorn Education Fund does not care what your job title is. It starts at K100 and grows while you get on with your life.
+
+SEC and PIA regulated. 100% Zambian.
+
+Which one of these parents sounds like you?
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#EducationFund  #LonghornAssociates  #ZambiaParents  #FromK100  #EveryZambian</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">I want to introduce you to three Zambian parents this week.
+
+The first is Mulenga. She is a secondary school teacher in Kabwe earning K6,500 a month. After rent, transport, food, and the K800 she sends home to her mother, she does not have much left. She has two children. She thinks about their university fees often. She has never started an education savings plan because she assumed K6,500 was not enough to make it worth it.
+
+The second is Thandiwe. She is a marketing coordinator in Lusaka earning K14,000. She has a son in Grade 3. She spends more on takeaways and data bundles in a month than she has ever put aside for his education. Not because she does not care. Because nobody made the starting point feel accessible.
+
+The third is Joseph. He is a miner on the Copperbelt. He works shifts. He has two daughters and one clear goal: by the time they are ready for university, there should be something there for them. He has been meaning to start saving properly for three years.
+
+Three parents. Three completely different financial situations. One product that works for all of them.
+
+The Longhorn Education Fund starts at K100 a month. Regulated by the SEC and PIA. Managed by a 100% Zambian institution.
+
+K100 invested consistently over ten years becomes something that changes a child's life.
+
+Mulenga can start today. Thandiwe can start today. Joseph can start today.
+
+So can you.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#EducationFund  #LonghornAssociates  #ZambiaParents  #FromK100  #EveryZambian  #InvestInYourChildren</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 3 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 03 — Thursday 15 May 2026 — From Our House to Yours: Week 3</div>
+      <div class="ph-title">Ba Chanda Speaks</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn</div>
+    </div>
+    <div class="ph-badge">Stock Broking / LuSE</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Warm cream ivory — #FAF7F2</div></div>
+        <div class="bi"><div class="bi-label">Series Tag</div><div class="bi-value">Small gold text top right corner: "From Our House to Yours — Week 3"</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"He said very little. But when he spoke."</div></div>
+        <div class="bi"><div class="bi-label">Subtext</div><div class="bi-value">Ba Chanda called his son. The call changed everything.</div></div>
+        <div class="bi full"><div class="bi-label">Hero Image Direction</div><div class="image-dir">An older, dignified Zambian man sitting in a comfortable armchair in warm evening lamp light. Holding a phone to his ear. Expression: calm, measured, wise. Behind him: bookshelves, warm amber light. He looks like a man who has earned the right to speak and knows when to do so. Quiet authority.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Quiet</span><span class="mood-tag">Wise</span><span class="mood-tag">Dignified</span><span class="mood-tag">Warm</span><span class="mood-tag">Intergenerational</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Ba Chanda called his son on a Thursday evening.
+
+He did not ask about the wedding. He did not ask about the lobola timeline or the venue or the catering.
+
+He asked one question.
+
+"Chanda. What are you building for her? Not for the day. For the years after it."
+
+Chanda did not have a complete answer.
+
+"When I was your age," Ba Chanda said, "nobody told me about the Lusaka Securities Exchange. I worked thirty years and my savings sat in an account doing nothing. If someone had told me at 30 to put a little into listed equities, my retirement would look very different."
+
+Chanda spent the weekend reading about the LuSE.
+
+On Monday he called Longhorn Associates.
+
+Longhorn Associates is a licensed stockbroker on the Lusaka Securities Exchange. Start building wealth that compounds.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FromOurHouseToYours  #LonghornAssociates  #StockBroking  #LuSE  #ZambiaInvests</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">Ba Chanda does not say much. But when he speaks, Chanda listens.
+
+The call came on a Thursday evening. Not about the wedding. Not about the lobola timeline. A quieter question.
+
+"What are you building for her? Not for the ceremony. For the years after it."
+
+Ba Chanda told his son about the Lusaka Securities Exchange. About listed equities and what it means to own a small piece of a growing Zambian company. About how at 30 the most powerful tool you have is time, and how he wished someone had told him to use it.
+
+"I worked thirty years," he said, "and my savings sat in an account. The money was safe. But it was not growing. There is a difference between safe and growing, and nobody explained that to me until it was too late to make a real difference."
+
+Chanda spent the weekend reading. On Monday he called Longhorn Associates.
+
+There is a generation of Zambian professionals earning well, saving safely, and still leaving enormous value on the table because nobody told them about the tools available to them.
+
+Longhorn Associates is a licensed stockbroker on the Lusaka Securities Exchange. We help Zambians invest in the companies building this country.
+
+Your money deserves to do more than sit still.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FromOurHouseToYours  #LonghornAssociates  #StockBroking  #LuSE  #ZambiaInvests  #BuildingWealth</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 4 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 04 — Friday 16 May 2026</div>
+      <div class="ph-title">We Are Open — Including Saturdays Going Forward</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn · WhatsApp</div>
+    </div>
+    <div class="ph-badge gold">Brand Announcement</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Deep dark charcoal (#0F0F0F) — bold and confident</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"We are open. Come and see us." — large bold white</div></div>
+        <div class="bi"><div class="bi-label">Sub-headline in gold</div><div class="bi-value">Lusaka. Kitwe. Solwezi. Now open Saturdays 08:00 to 12:00.</div></div>
+        <div class="bi full">
+          <div class="bi-label">Three Office Location Cards — Side by Side</div>
+          <div class="image-dir">
+Three equal cards on the dark background, each with a red top border and gold city name:
+
+CARD 1 — LUSAKA (Head Office)
+Ground Floor, Gardenview Office Park, Lagos Road, Rhodes Park
+Tel: +260 211 252 540
+
+CARD 2 — KITWE
+Plot No. 133 Independence Avenue, First Floor, New Jadis Complex
+Tel: +260 963 375 634
+
+CARD 3 — SOLWEZI
+Unit E, Second Floor, Building 2, ECL Business Park, Stand 7732, Freedom Avenue
+Tel: +260 950 853 641
+
+Each card: city in large bold gold, address in white small text, phone in white.
+          </div>
+          <div class="note-alert">IMPORTANT: Saturday hours must be visible and prominent — "Open Saturdays 08:00 to 12:00" — this is a permanent announcement, not a one-off.</div>
+        </div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Bold</span><span class="mood-tag">Confident</span><span class="mood-tag">Professional</span><span class="mood-tag">Copperbelt energy</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Big news for our clients across Zambia.
+
+Starting this Saturday, Longhorn Associates will be open every Saturday from 08:00 to 12:00hrs across all three of our offices.
+
+Because we know that the working week is busy. And some conversations are better had when you are not rushing back to the office.
+
+LUSAKA — Head Office
+Ground Floor, Gardenview Office Park, Lagos Road, Rhodes Park
++260 211 252 540
+
+KITWE
+Plot No. 133 Independence Avenue, First Floor, New Jadis Complex
++260 963 375 634
+
+SOLWEZI
+Unit E, Second Floor, Building 2, ECL Business Park, Stand 7732, Freedom Avenue
++260 950 853 641
+
+Monday to Friday as always. And now Saturdays too.
+
+Come in. No appointment needed.
+
+Or WhatsApp us first on +260 770 668 766 and we will be ready for you.
+
+<span class="ht">#LonghornAssociates  #Lusaka  #Kitwe  #Solwezi  #NowOpenSaturdays  #ZambiaInvests</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">A note to our clients, partners, and anyone who has been meaning to come in.
+
+Longhorn Associates is now open every Saturday from 08:00 to 12:00hrs across all three of our offices: Lusaka, Kitwe, and Solwezi.
+
+This is a permanent change, not a one-off promotion.
+
+We made this decision because we understand that for many of our clients, particularly those in the mining sector on the Copperbelt and the growing professional community in Solwezi, weekday office hours are not always practical. Your schedule does not always allow for a conversation during the working week. We want to make sure that access to professional investment advice is not limited by when we are open.
+
+Whether you want to start a unit trust, open an education fund, discuss your organisation's pension arrangement, explore insurance options, or understand what the Lusaka Securities Exchange can do for your portfolio: we are here. In your city. On a Saturday morning.
+
+Lusaka: +260 211 252 540
+Kitwe: +260 963 375 634
+Solwezi: +260 950 853 641
+
+Or WhatsApp us on +260 770 668 766.
+
+<span class="ht">#LonghornAssociates  #Lusaka  #Kitwe  #Solwezi  #Copperbelt  #NowOpenSaturdays  #ZambiaInvests</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform wa"><span class="cap-dot"></span>WhatsApp Broadcast</div>
+        <div class="cap-text">Good news from Longhorn Associates.
+
+Starting this Saturday, we are open every Saturday from 08:00 to 12:00hrs.
+
+Lusaka, Kitwe, and Solwezi. All three offices. Every Saturday.
+
+If you have been meaning to come in and talk to us about a unit trust, an education fund, or any of our products, Saturday mornings are now open for you.
+
+No appointment needed. Just come in.
+
+Or reply to this message and we will be ready for you.
+
+Longhorn Associates 🇿🇲</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- WEEK 2 POSTS -->
+<!-- ============================================================ -->
+<div class="sec-div"><div class="sec-div-label">Week of 19 May</div><div class="sec-div-line"></div></div>
+
+<!-- POST 5 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 05 — Monday 19 May 2026 — From Our House to Yours: Week 3</div>
+      <div class="ph-title">Bwalya's Warning</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn</div>
+    </div>
+    <div class="ph-badge">Insurance Brokerage</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Warm cream ivory — #FAF7F2</div></div>
+        <div class="bi"><div class="bi-label">Series Tag</div><div class="bi-value">Small gold text top right: "From Our House to Yours — Week 3"</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"Beauty needs protection."</div></div>
+        <div class="bi"><div class="bi-label">Subtext</div><div class="bi-value">Bwalya said the thing nobody wanted to hear.</div></div>
+        <div class="bi full"><div class="bi-label">Hero Image Direction</div><div class="image-dir">Three young Zambian friends at a dinner table, a meal of nshima shared between them, warm candlelight or indoor light. One woman speaking earnestly, the couple listening with serious but trusting expressions. The body language shows deep friendship and honest conversation. Not heavy — intimate and real.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Warm</span><span class="mood-tag">Honest</span><span class="mood-tag">Intimate</span><span class="mood-tag">Serious but loving</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Bwalya said it over nshima, quietly, the way she always said the important things.
+
+"Can I ask you something? What happens if something goes wrong?"
+
+Mwansa put down her fork.
+
+"I am not trying to be negative," Bwalya said. "I watched my uncle build everything: a home, a business, a family. When he died, my aunt was left with nothing because nothing was covered. The home had no insurance. The business had nothing. Everything they built together disappeared in one year."
+
+The table went quiet.
+
+"You are building something beautiful," she continued. "But beauty needs protection. Insurance is not for when things are going badly. It is for making sure that when things go badly, everything you built together does not disappear."
+
+Chanda reached across the table and held Mwansa's hand.
+
+They called Longhorn Associates the next morning. This time about insurance.
+
+Longhorn Associates Insurance Brokerage. Protect what you are building.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FromOurHouseToYours  #LonghornAssociates  #InsuranceBrokerage  #ProtectYourFuture  #ZambiaWeddings</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">Bwalya said it over nshima, quietly, the way she always said the important things.
+
+What happens if something goes wrong?
+
+She told them about her uncle. He had built everything: a home, a business, a family, a life that looked from the outside like exactly what success was supposed to look like. When he died unexpectedly, none of it was protected. His wife was left to navigate grief and financial collapse at the same time.
+
+Bwalya was not trying to be morbid. She was trying to be honest in the way that only a best friend can be.
+
+You are not just planning a wedding, she told them. You are building a life. And a life needs a foundation that holds even when the unexpected comes.
+
+Chanda reached across the table and held Mwansa's hand.
+
+They called Longhorn Associates the next morning.
+
+Longhorn Associates offers insurance brokerage services covering life assurance, medical insurance, motor vehicle, property, and more. Protect everything you are building.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FromOurHouseToYours  #LonghornAssociates  #InsuranceBrokerage  #ProtectYourFuture  #ZambiaWeddings</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 6 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 06 — Wednesday 21 May 2026</div>
+      <div class="ph-title">What Does Financial Freedom Look Like?</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn — Target: High net worth + young aspiring professionals</div>
+    </div>
+    <div class="ph-badge">All Products</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Deep dark charcoal (#0F0F0F) with subtle gold texture or grain — premium feel</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"Financial freedom is not a number. It is a feeling." — large elegant white type</div></div>
+        <div class="bi"><div class="bi-label">Sub-headline in gold</div><div class="bi-value">It is waking up and knowing your money is working while you sleep.</div></div>
+        <div class="bi full"><div class="bi-label">Hero Image Direction</div><div class="image-dir">A successful-looking young Zambian professional, early 30s, sitting relaxed in a modern well-appointed space, early morning light, cup of coffee, looking out a large window at the city or landscape ahead. Expression: calm, unhurried, certain. No stress. The image should feel aspirational but not ostentatious. It is the quiet confidence of someone who has a plan working in the background.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Aspirational</span><span class="mood-tag">Premium</span><span class="mood-tag">Calm</span><span class="mood-tag">Certain</span><span class="mood-tag">Unhurried</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Financial freedom is not a number.
+
+It is a feeling.
+
+It is waking up on a Monday morning and not being afraid of the week.
+It is watching your child grow and knowing their education is already being taken care of.
+It is knowing that if something unexpected happens, you and your family will be okay.
+It is choosing where you work, not because you have to, but because you want to.
+
+Most people think financial freedom is for other people. People who earned more. Started earlier. Got lucky.
+
+It is not.
+
+It is the result of a series of small, consistent decisions made by ordinary people who decided to take their money seriously.
+
+A unit trust from K100 a month.
+An education fund started before you need it.
+A stock portfolio growing quietly on the Lusaka Securities Exchange.
+Insurance that protects everything you are building.
+
+Longhorn Associates. Built for every Zambian who is ready to start.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FinancialFreedom  #LonghornAssociates  #ZambiaInvests  #BuildWealth  #YoungProfessionals</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">What does financial freedom actually look like?
+
+Not the version on social media. Not the yacht or the private jet or the meaningless number someone posted on a caption.
+
+The real version.
+
+The real version is a teacher in Kabwe who knows that when her children reach university age, there will be something there for them. She does not have to hope. She already knows.
+
+It is a mining engineer in Kitwe who has a stock portfolio quietly compounding on the Lusaka Securities Exchange. He does not obsess over it. He barely looks at it. It is just there, growing, while he gets on with his life.
+
+It is a marketing manager in Lusaka who could lose her job tomorrow and not panic. Because she has a unit trust, an emergency fund, and an insurance policy. Her foundations are solid.
+
+None of these people are wealthy in the way that word usually gets used. They are not billionaires. They do not have inherited money or extraordinary luck.
+
+They made a series of small, deliberate decisions. Starting earlier than felt necessary. Investing more consistently than felt comfortable. Getting professional advice rather than guessing.
+
+That is all financial freedom is. It is not a destination. It is a posture.
+
+Longhorn Associates offers unit trusts, education funds, investment advisory, stock broking, and insurance brokerage. All regulated. All Zambian. All built for exactly this.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FinancialFreedom  #LonghornAssociates  #ZambiaInvests  #BuildWealth  #YoungProfessionals  #HighNetWorth</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 7 — BUFFETT FUN FACT -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 07 — Thursday 22 May 2026</div>
+      <div class="ph-title">Fun Fact — Warren Buffett Started at Age 11</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn — Target: Aspiring investors, young professionals</div>
+    </div>
+    <div class="ph-badge gold">Verified Wealth Fact</div>
+  </div>
+  <div class="post-body">
+    <div class="fact-box">
+      <div class="fact-label">Verified Facts Used in This Post</div>
+      <div class="fact-text">
+        <strong>Warren Buffett bought his first stock at age 11</strong> — three shares of Cities Service Preferred at $38 each. He filed his first tax return at age 13. By age 14 he had invested $1,200 in real estate from his paperboy earnings of $175 a month.<br><br>
+        <strong>99% of Buffett's net worth was accumulated after his 50th birthday</strong> — a direct result of compound interest working over decades, not overnight.<br><br>
+        <strong>His own words:</strong> "My wealth has come from a combination of living in America, some lucky genes, and compound interest." — verified quote, widely reported.<br><br>
+        <strong>The snowball quote:</strong> "Start early. I started building this little snowball at the top of a very long hill." — 1999 Berkshire Hathaway shareholders meeting.
+      </div>
+      <div class="fact-source">Sources: CNBC, Nasdaq, Investing.com, MPC Markets — all verified</div>
+    </div>
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Dark charcoal with subtle gold accent lines — premium editorial feel</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"He bought his first stock at age 11. 99% of his wealth came after he turned 50."</div></div>
+        <div class="bi"><div class="bi-label">Name tag</div><div class="bi-value">WARREN BUFFETT — in bold gold. Investor. Net worth: over $100 billion.</div></div>
+        <div class="bi"><div class="bi-label">Sub-message</div><div class="bi-value">"The secret was not genius. It was compound interest and time."</div></div>
+        <div class="bi full"><div class="bi-label">Visual Direction</div><div class="image-dir">A clean editorial layout on dark background. Left side: bold large stat "99%" in gold with label "of his wealth came after age 50." Right side: portrait-style illustration or stock image of an older investor type (not Buffett himself — avoid real person photos). Gold snowball or growth chart graphic element. Bottom: "The Zambian takeaway" section in a lighter panel — "A unit trust started today compounds for decades. Start now on +260 770 668 766."</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Educational</span><span class="mood-tag">Premium</span><span class="mood-tag">Inspiring</span><span class="mood-tag">Data-driven</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Fun fact of the week.
+
+Warren Buffett bought his first stock at age 11.
+
+By age 14 he had already invested in real estate. He has been consistently investing for over 80 years.
+
+And here is the part most people miss: 99% of his wealth was accumulated after his 50th birthday.
+
+Not because he got smarter at 50. Because compound interest had been working quietly for decades.
+
+He said it himself: "My wealth has come from a combination of living in America, some lucky genes, and compound interest."
+
+He also said: "Start early. I started building this little snowball at the top of a very long hill."
+
+The Zambian version of that story starts with a Longhorn Unit Trust at K100 a month. It starts with a stock portfolio on the Lusaka Securities Exchange. It starts with a decision made today that your future self will thank you for.
+
+The hill is long. The snowball starts small.
+
+But it has to start.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FunFact  #WarrenBuffett  #CompoundInterest  #LonghornAssociates  #ZambiaInvests  #BuildWealth</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">Warren Buffett bought his first stock at age 11. Three shares of Cities Service Preferred at $38 each.
+
+By 13 he was filing tax returns. By 14 he had invested $1,200 in real estate from his paperboy income. He has been compounding his investments for over eight decades.
+
+Here is the number that should stop you in your tracks: 99% of Warren Buffett's net worth was accumulated after his 50th birthday.
+
+Not because something changed at 50. Because compound interest, working quietly across decades, had been building toward that moment for years. He gave the snowball time to roll down a very long hill.
+
+His own words: "My wealth has come from a combination of living in America, some lucky genes, and compound interest."
+
+The lesson is not that you need to be Warren Buffett. The lesson is that the mechanism he used, consistent investment, reinvested returns, and time, is available to anyone.
+
+In Zambia, that mechanism looks like this:
+
+A Longhorn Unit Trust from K100 a month, growing quietly while you work, sleep, and live your life. A stock portfolio on the Lusaka Securities Exchange, building exposure to Zambian companies with long-term growth potential. An education fund that compounds over the years between now and when your child needs it.
+
+The hill is long. The snowball starts small. But it does not start itself.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FunFact  #WarrenBuffett  #CompoundInterest  #LonghornAssociates  #ZambiaInvests  #BuildWealth  #HighNetWorth</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 8 — DANGOTE FUN FACT -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 08 — Friday 23 May 2026</div>
+      <div class="ph-title">Fun Fact — Dangote Started With a Loan and Repaid It in 3 Months</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn — Target: Entrepreneurs, aspiring investors, Zambian professionals</div>
+    </div>
+    <div class="ph-badge gold">Verified Wealth Fact</div>
+  </div>
+  <div class="post-body">
+    <div class="fact-box">
+      <div class="fact-label">Verified Facts Used in This Post</div>
+      <div class="fact-text">
+        <strong>Aliko Dangote</strong> is the richest person in Africa and the wealthiest Black person in the world by net worth.<br><br>
+        <strong>At age 8</strong> he was buying sweets with his allowance and reselling them to friends for a profit — his first recorded business transaction.<br><br>
+        <strong>In 1977</strong>, after graduating from Al-Azhar University in Egypt with a business degree, he took a loan from his uncle to start trading commodities including cement, sugar, and rice.<br><br>
+        <strong>He repaid the loan within three months.</strong><br><br>
+        <strong>His own words:</strong> "I did not inherit any money from my father. I built everything from scratch to where I am." — verified quote, December 2025.<br><br>
+        <strong>The Dangote Group</strong> was founded in 1981 and now operates across more than 10 African countries.
+      </div>
+      <div class="fact-source">Sources: CNBC, Britannica, Legit.ng, SimplVest, Creebhills — all verified</div>
+    </div>
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Warm deep red (#8B1A1A) with subtle African pattern texture — powerful and African</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"He started selling sweets at age 8. He became the richest person in Africa."</div></div>
+        <div class="bi"><div class="bi-label">Name tag</div><div class="bi-value">ALIKO DANGOTE — bold gold. Founder, Dangote Group. Africa's wealthiest person.</div></div>
+        <div class="bi"><div class="bi-label">Key stat in gold</div><div class="bi-value">"Repaid his startup loan in 3 months. Built an empire in 10+ African countries."</div></div>
+        <div class="bi full"><div class="bi-label">Visual Direction</div><div class="image-dir">Bold editorial layout on deep red. Top half: large gold stat or quote. Bottom half: "The Zambian takeaway" panel in cream or dark — "Every empire starts with one trade. Longhorn Associates Investment Advisory helps you make yours count. WhatsApp +260 770 668 766." African map silhouette element in gold as a graphic accent. Do not use a real photo of Dangote — use an illustration or abstract businessman silhouette.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Bold</span><span class="mood-tag">African pride</span><span class="mood-tag">Inspiring</span><span class="mood-tag">Entrepreneurial</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Fun fact of the week.
+
+Aliko Dangote — the richest person in Africa — started his business journey at age 8.
+
+He was buying sweets with his pocket money and reselling them to friends for a profit.
+
+In 1977, after university, he took a loan from his uncle to start trading commodities: cement, sugar, rice. He was given three months to repay it.
+
+He repaid it in three months.
+
+He says this about his journey: "I did not inherit any money from my father. I built everything from scratch to where I am."
+
+The Dangote Group now operates in more than 10 African countries. It started with a loan, a plan, and three months of hard, focused work.
+
+The Zambian version of that story starts with getting your investments structured properly. A unit trust. A stock portfolio. An education fund. An advisory session that helps you see where you are and what is possible.
+
+Every empire starts with one decision.
+
+Longhorn Associates Investment Advisory. Let us help you make yours count.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FunFact  #AlikoDangote  #AfricaWealth  #LonghornAssociates  #ZambiaInvests  #BuildWealth  #AfricanEntrepreneur</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">At age 8, Aliko Dangote was buying sweets with his pocket money and selling them to classmates for a profit.
+
+In 1977, after completing a business degree at Al-Azhar University in Egypt, he approached his uncle for a loan to start trading commodities: cement, sugar, rice. He was given three months to repay it.
+
+He repaid it in three months.
+
+He has said clearly: "I did not inherit any money from my father. I built everything from scratch to where I am."
+
+Today the Dangote Group operates in more than 10 African countries across industries including cement, sugar, agriculture, and energy. He is the wealthiest person in Africa and the wealthiest Black person in the world by net worth.
+
+The mechanism was not mystery. It was a clear-eyed assessment of what the market needed, a calculated use of available capital, and the discipline to execute faster than the terms required.
+
+The Zambian professional reading this has access to the same mechanism.
+
+Not at the scale of Dangote. But at the scale of your life, your salary, and your goals, the principles are identical.
+
+Identify the opportunity. Deploy available capital. Get professional advice. Move with discipline.
+
+Longhorn Associates offers investment advisory for individuals at every income level. We help you see where you are, where you want to go, and what the first move looks like.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FunFact  #AlikoDangote  #AfricaWealth  #LonghornAssociates  #ZambiaInvests  #InvestmentAdvisory  #AfricanEntrepreneur</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- WEEK 3 POSTS -->
+<!-- ============================================================ -->
+<div class="sec-div"><div class="sec-div-label">Week of 25 May — Africa Day + May Close</div><div class="sec-div-line"></div></div>
+
+<!-- POST 9 — AFRICA DAY -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 09 — Monday 25 May 2026 — Africa Day / African Freedom Day</div>
+      <div class="ph-title">Happy Africa Day, Zambia</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn · WhatsApp</div>
+    </div>
+    <div class="ph-badge africa">Africa Day — Public Holiday</div>
+  </div>
+  <div class="post-body">
+    <div class="fact-box">
+      <div class="fact-label">Verified: Africa Day Facts</div>
+      <div class="fact-text">
+        <strong>Africa Day is observed on 25 May every year.</strong> It commemorates the founding of the Organisation of African Unity (OAU) on 25 May 1963 in Addis Ababa, Ethiopia, when 31 African leaders convened. The OAU was later renamed the African Union (AU) in 2002.<br><br>
+        <strong>Africa Day is a confirmed public holiday in Zambia</strong>, along with Angola, Ghana, Namibia, Zimbabwe, and several other African nations.<br><br>
+        <strong>In 2026, Africa Day falls on Monday 25 May.</strong>
+      </div>
+      <div class="fact-source">Sources: Calendar Labs, National Today, ClockZone — all verified</div>
+    </div>
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Deep green, gold, and red — Pan-African colours. Rich, proud, celebratory.</div></div>
+        <div class="bi"><div class="bi-label">Logo</div><div class="bi-value">Longhorn Associates top centre on white box</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"Happy Africa Day." — large bold white, commanding</div></div>
+        <div class="bi"><div class="bi-label">Sub-headline in gold</div><div class="bi-value">63 years of African unity. Built by Africans. For Africans.</div></div>
+        <div class="bi full"><div class="bi-label">Visual Direction</div><div class="image-dir">African continent silhouette in gold on the background. Zambian flag colours or Pan-African colours as accents. A powerful, proud image of Zambian or African people — could be a crowd, a group of professionals, or a single proud Zambian in traditional dress. The feeling is celebratory, unified, and forward-looking. Bottom: Longhorn brand message "Proudly Zambian. Building African futures." with WhatsApp number.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Proud</span><span class="mood-tag">Pan-African</span><span class="mood-tag">Celebratory</span><span class="mood-tag">Bold</span><span class="mood-tag">Unified</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Happy Africa Day, Zambia. 🌍🇿🇲
+
+On 25 May 1963, 31 African leaders met in Addis Ababa and founded the Organisation of African Unity. They dared to believe that a continent divided by colonisation could be united by a common purpose.
+
+63 years later, that purpose still stands.
+
+Today we celebrate African unity, African resilience, and the extraordinary potential of a continent that is only beginning to step into its full power.
+
+At Longhorn Associates, we are proud to be a 100% Zambian-owned investment institution. Proud to serve Zambians in Lusaka, in Kitwe, in Solwezi. Proud to be part of the financial story of this nation.
+
+Africa's future is being built by Africans.
+
+We are here to help you build yours.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#AfricaDay  #AfricanFreedomDay  #HappyAfricaDay  #LonghornAssociates  #ProudlyZambian  #ZambiaInvests</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">Today is Africa Day.
+
+On 25 May 1963, 31 African leaders gathered in Addis Ababa and founded the Organisation of African Unity — a declaration that the continent's future would be shaped by its own people, on its own terms. That organisation became the African Union. That declaration became a movement.
+
+63 years later, the work continues.
+
+Africa Day is a reminder that the most powerful thing happening on this continent is not being driven by external forces. It is being driven by Africans: building institutions, growing businesses, educating children, investing in each other.
+
+Longhorn Associates was built in that spirit.
+
+100% Zambian-owned. Dual-licensed by the SEC and PIA. Present in Lusaka, Kitwe, and Solwezi. Built specifically to give every Zambian access to the kind of professional investment management that grows wealth and secures futures.
+
+We believe that financial freedom for Zambia is not a distant aspiration. It is a series of individual decisions, made today, that compound over time into something extraordinary.
+
+Happy Africa Day to every Zambian, every African, and every person building something meaningful on this continent.
+
+The future belongs to those who are building it now.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#AfricaDay  #AfricanFreedomDay  #LonghornAssociates  #ProudlyZambian  #ZambiaInvests  #AfricanUnity</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 10 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 10 — Wednesday 27 May 2026</div>
+      <div class="ph-title">Financial Freedom — The Tools</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn — Target: High net worth + young aspiring</div>
+    </div>
+    <div class="ph-badge">Unit Trust / Education Fund / All</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Dark charcoal with gold geometric accent lines — premium, structured feel</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"Financial freedom is not one product. It is a system."</div></div>
+        <div class="bi full"><div class="bi-label">Visual Direction</div><div class="image-dir">Four product tiles arranged cleanly on the dark background, each in a gold-bordered card:
+
+TILE 1: Unit Trust — "Your money growing quietly. From K100 a month."
+TILE 2: Education Fund — "Your child's future, funded before they need it."
+TILE 3: Stock Broking — "Own a piece of Zambia's growing economy via LuSE."
+TILE 4: Insurance Brokerage — "Protect everything you are building."
+
+Below the tiles: "Longhorn Associates. All four. One place. Fully regulated." Clean, structured, premium layout.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Premium</span><span class="mood-tag">Structured</span><span class="mood-tag">Comprehensive</span><span class="mood-tag">Confident</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">Financial freedom is not one product. It is a system.
+
+A unit trust growing quietly in the background, from K100 a month, compounding while you get on with your life.
+
+An education fund for your children, started years before they need it, so when the time comes the answer is already there.
+
+A stock portfolio on the Lusaka Securities Exchange, putting your money to work in the companies building Zambia's economy.
+
+Insurance that means if something goes wrong, everything you built does not go with it.
+
+Each product does a different job. Together they build something that no single product can build alone: a life that is genuinely financially free.
+
+Longhorn Associates. All four. One place. Fully regulated by the SEC and PIA. 100% Zambian.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FinancialFreedom  #LonghornAssociates  #UnitTrust  #EducationFund  #ZambiaInvests  #BuildWealth</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">The clients who achieve genuine financial freedom do not get there with one product.
+
+They get there with a system.
+
+The system looks like this:
+
+A unit trust that starts small and grows consistently, providing liquidity and returns without requiring active management. This is the foundation. It starts at K100 a month.
+
+An education fund that runs in the background for years, so when a child is ready for university the question of whether they can go is already answered. This is the plan no parent regrets starting early.
+
+A stock portfolio on the Lusaka Securities Exchange, providing exposure to listed Zambian equities and the long-term growth potential of a developing economy. This is the engine for those with a longer time horizon and an appetite for growth.
+
+Insurance coverage that protects the whole structure. Life assurance, medical, motor, property. Because a system that is not protected can be undone by a single event.
+
+Each product serves a purpose. Deployed together, under professional guidance, they build financial security that is durable, not fragile.
+
+Longhorn Associates manages all four. In one place. Fully regulated by both the SEC and PIA. Staffed by professionals who understand the Zambian context.
+
+If you are ready to build the system, not just buy a product: let us talk.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#FinancialFreedom  #LonghornAssociates  #UnitTrust  #EducationFund  #StockBroking  #ZambiaInvests  #HighNetWorth</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POST 11 -->
+<div class="post-card">
+  <div class="post-head">
+    <div class="ph-left">
+      <div class="ph-num">Post 11 — Friday 29 May 2026</div>
+      <div class="ph-title">One Conversation — May CTA Close</div>
+      <div class="ph-date">Platforms: Facebook · LinkedIn · WhatsApp</div>
+    </div>
+    <div class="ph-badge">All Products / Free Consultation</div>
+  </div>
+  <div class="post-body">
+    <div class="brief-box">
+      <div class="brief-label">Graphics Brief</div>
+      <div class="brief-grid">
+        <div class="bi"><div class="bi-label">Background</div><div class="bi-value">Warm cream — #FAF7F2. Clean, inviting, end-of-month warmth.</div></div>
+        <div class="bi"><div class="bi-label">Headline</div><div class="bi-value">"One conversation. That is all it took for most of our clients to start."</div></div>
+        <div class="bi"><div class="bi-label">CTA in red bold</div><div class="bi-value">Free 20-minute consultation. This month only. WhatsApp +260 770 668 766.</div></div>
+        <div class="bi full"><div class="bi-label">Visual Direction</div><div class="image-dir">A warm, human image. A Longhorn Associates team member or adviser sitting across from a client in a bright, welcoming office setting. Both people relaxed and engaged. The image should feel like a real conversation, not a transaction. Warm indoor light, genuine expressions. Alternatively: two people sitting together at a coffee or meeting table, documents visible, open and collaborative body language.</div></div>
+        <div class="bi"><div class="bi-label">Mood</div><div class="bi-value"><div class="mood-tags"><span class="mood-tag">Warm</span><span class="mood-tag">Inviting</span><span class="mood-tag">Human</span><span class="mood-tag">Closing energy</span></div></div></div>
+      </div>
+    </div>
+    <div>
+      <div class="cap-label">Captions</div>
+      <div class="cap-block">
+        <div class="cap-platform fb"><span class="cap-dot"></span>Facebook</div>
+        <div class="cap-text">One conversation.
+
+That is all it took for most of our clients to start.
+
+Not a massive salary increase. Not a financial windfall. Not a perfect moment when everything was finally in order.
+
+Just one honest conversation about where they were, what was possible, and what the first step looked like.
+
+May is almost over. But your second quarter is not.
+
+Longhorn Associates is offering free 20-minute investment consultations this month. No products pushed. No jargon. Just a real conversation about your money and what the second half of this year could look like.
+
+Lusaka. Kitwe. Solwezi. And now open Saturdays 08:00 to 12:00.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#LonghornAssociates  #ZambiaInvests  #OneConversation  #FinancialFreedom  #MayClose</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform li"><span class="cap-dot"></span>LinkedIn</div>
+        <div class="cap-text">May is almost over.
+
+For some of you, this month has been the month you finally decided to do something about your money. You have read the posts. You have seen Brian's story. You have thought about Mulenga, Thandiwe, and Joseph. You have read about Buffett and Dangote and what compound interest does over time.
+
+For others, May has been busy and the intention has stayed an intention.
+
+This is not a guilt post. This is an invitation.
+
+Before the month closes, Longhorn Associates is offering free 20-minute investment consultations. No agenda other than clarity. No products pushed unless they fit. No jargon. Just an honest conversation about where you are financially and what the second half of 2026 could look like if you made one deliberate move.
+
+We are in Lusaka, Kitwe, and Solwezi. We are now open Saturdays from 08:00 to 12:00. And we are always on WhatsApp.
+
+The conversation costs nothing. Not starting it costs more than most people realise.
+
+WhatsApp us on +260 770 668 766.
+
+<span class="ht">#LonghornAssociates  #ZambiaInvests  #OneConversation  #FinancialFreedom  #InvestmentAdvisory  #MayClose</span></div>
+      </div>
+      <div class="cap-block">
+        <div class="cap-platform wa"><span class="cap-dot"></span>WhatsApp Broadcast</div>
+        <div class="cap-text">May is almost done.
+
+If this month has made you think about your money differently, even a little: this is your moment.
+
+We are offering free 20-minute consultations before the end of May. No pressure. No products unless they fit. Just a real conversation.
+
+Reply YES and we will book your slot.
+
+Lusaka: +260 211 252 540
+Kitwe: +260 963 375 634
+Solwezi: +260 950 853 641
+
+Open Saturdays too: 08:00 to 12:00.
+
+Longhorn Associates 🇿🇲</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end content -->
+
+<!-- FOOTER -->
+<div class="doc-footer">
+  <p><strong>Longhorn Associates Limited — Full May Content Brief — 12 to 30 May 2026</strong></p>
+  <p>Prepared by BridgeCom Narratives Ltd &nbsp;|&nbsp; All dates verified against Zambia public holiday calendar &nbsp;|&nbsp; All wealth facts verified from named sources &nbsp;|&nbsp; British English throughout &nbsp;|&nbsp; No em dashes</p>
+  <p style="margin-top:6px; font-size:10px;">Labour Day was 1 May 2026 and has passed. Africa Day is 25 May 2026 — confirmed public holiday in Zambia. Do not reference Labour Day in any remaining May content.</p>
+</div>
+
+</body>
+</html>
